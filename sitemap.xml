@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Páginas principales -->
   <url>
     <loc>https://www.busmatch.cl/</loc>
   </url>
@@ -14,8 +12,6 @@
   <url>
     <loc>https://www.busmatch.cl/conductores</loc>
   </url>
-
-  <!-- Zona Norte desde y hacia Santiago -->
   <url>
     <loc>https://www.busmatch.cl/rutas/santiago-a-arica</loc>
   </url>
@@ -64,8 +60,6 @@
   <url>
     <loc>https://www.busmatch.cl/rutas/ovalle-a-santiago</loc>
   </url>
-
-  <!-- Conexiones internas Zona Norte -->
   <url>
     <loc>https://www.busmatch.cl/rutas/arica-a-iquique</loc>
   </url>
@@ -87,8 +81,6 @@
   <url>
     <loc>https://www.busmatch.cl/rutas/copiapo-a-la-serena</loc>
   </url>
-
-  <!-- Zona Centro y Costa desde y hacia Santiago -->
   <url>
     <loc>https://www.busmatch.cl/rutas/santiago-a-valparaiso</loc>
   </url>
@@ -146,8 +138,6 @@
   <url>
     <loc>https://www.busmatch.cl/rutas/chillan-a-santiago</loc>
   </url>
-
-  <!-- Zona Centro-Sur y Sur desde y hacia Santiago -->
   <url>
     <loc>https://www.busmatch.cl/rutas/santiago-a-concepcion</loc>
   </url>
@@ -199,8 +189,6 @@
   <url>
     <loc>https://www.busmatch.cl/rutas/santiago-a-ancud</loc>
   </url>
-
-  <!-- Conexiones internas Zona Sur y Austral -->
   <url>
     <loc>https://www.busmatch.cl/rutas/concepcion-a-chillan</loc>
   </url>
@@ -246,6 +234,4 @@
   <url>
     <loc>https://www.busmatch.cl/rutas/puerto-natales-a-punta-arenas</loc>
   </url>
-
 </urlset>
-```
